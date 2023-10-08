@@ -10,7 +10,7 @@
 * Le jeu avec BetterOtherRoles peut maintenant être lancé en ouvrant l'éxecutable **Among Us.exe**. **Steam doit être ouvert et connecté** lors du lancement du jeu.
 
 # Installation sur Epic Game Store
-*Cette partie de la documentation n'a pas pu être rédigée pur le moment*.
+*Cette partie de la documentation n'a pas pu être rédigée pour le moment*.
 **[Pour toute proposition de contenu merci d'ouvrir une issue](https://github.com/EnoPM/BetterOtherRoles/issues)**.
 
 # Mise à jour manuelle
