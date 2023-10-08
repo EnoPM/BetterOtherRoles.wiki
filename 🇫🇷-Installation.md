@@ -11,4 +11,9 @@
 
 # Installation sur Epic Game Store
 *Cette partie de la documentation n'a pas pu être rédigée pur le moment*.
-**[Pour toute proposition de contenu merci d'ouvrir une issue](https://github.com/EnoPM/BetterOtherRoles/issues)**
+**[Pour toute proposition de contenu merci d'ouvrir une issue](https://github.com/EnoPM/BetterOtherRoles/issues)**.
+
+# Mise à jour manuelle
+* Télécharger la dernière release : [BetterOtherRoles.dll](https://github.com/EnoPM/BetterOtherRoles/releases/download/v1.4.8/BetterOtherRoles.dll). Le navigateur ou le système d'exploitation peut ne pas toujours laisser le téléchargement se faire. Il faudra dans ce cas une interaction manuelle pour "faire confiance à l'éditeur" ou "accepter le risque".
+* Se rendre dans le dossier d'installation du jeu avec BetterOtherRoles puis parcourir le chemin de dossier suivant: `BepInEx/plugins/BetterOtherRoles` et remplacer le fichier `BetterOtherRoles.dll` par celui qui vient d'être téléchargé.
+* Le jeu peut maintenant être lancé et sur la dernière version.
