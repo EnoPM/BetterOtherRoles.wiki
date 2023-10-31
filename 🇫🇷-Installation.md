@@ -1,7 +1,7 @@
 # Installation sur Steam
 ### Prérequis
 * Posséder le jeu **Among Us sur Steam**.
-* Télécharger l'archive de la dernière release : [BetterOtherRoles.v1.5.1.zip](https://github.com/EnoPM/BetterOtherRoles/releases/download/v1.5.1/BetterOtherRoles.v1.5.1.zip)
+* Télécharger l'archive de la dernière release : [BetterOtherRoles.v1.5.2.zip](https://github.com/EnoPM/BetterOtherRoles/releases/download/v1.5.1/BetterOtherRoles.v1.5.2.zip)
 
 ### Créer un dossier de jeu BetterOtherRoles
 * Se rendre dans la **bibliothèque Steam** et faire un **clique droit** sur Among Us **dans la liste à gauche**, puis survoler **Gérer** pour enfin cliquer sur **Parcourir les fichiers locaux**.
@@ -14,6 +14,6 @@
 **[Pour toute proposition de contenu merci d'ouvrir une issue](https://github.com/EnoPM/BetterOtherRoles/issues)**.
 
 # Mise à jour manuelle
-* Télécharger la dernière release : [BetterOtherRoles.dll](https://github.com/EnoPM/BetterOtherRoles/releases/download/v1.5.1/BetterOtherRoles.dll). Le navigateur ou le système d'exploitation peut ne pas toujours laisser le téléchargement se faire. Il faudra dans ce cas une interaction manuelle pour "faire confiance à l'éditeur" ou "accepter le risque".
+* Télécharger la dernière release : [BetterOtherRoles.dll](https://github.com/EnoPM/BetterOtherRoles/releases/download/v1.5.2/BetterOtherRoles.dll). Le navigateur ou le système d'exploitation peut ne pas toujours laisser le téléchargement se faire. Il faudra dans ce cas une interaction manuelle pour "faire confiance à l'éditeur" ou "accepter le risque".
 * Se rendre dans le dossier d'installation du jeu avec BetterOtherRoles puis parcourir le chemin de dossier suivant: `BepInEx/plugins/BetterOtherRoles` et remplacer le fichier `BetterOtherRoles.dll` par celui qui vient d'être téléchargé.
 * Le jeu peut maintenant être lancé et sur la dernière version.
